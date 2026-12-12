@@ -1,7 +1,7 @@
 # Ezkielyna Image MCP
 
 <!-- ezk:badges -->
-[![npm](https://img.shields.io/npm/v/ezkielyna-image-mcp?color=c2410c)](https://www.npmjs.com/package/ezkielyna-image-mcp) [![CI](https://github.com/EzkielynaGroup/ezkielyna-image-mcp/actions/workflows/test.yml/badge.svg)](https://github.com/EzkielynaGroup/ezkielyna-image-mcp/actions/workflows/test.yml) [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.EzkielynaGroup%2Fezkielyna--image--mcp-1f6feb)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.EzkielynaGroup/ezkielyna-image-mcp) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![npm](https://img.shields.io/npm/v/ezkielyna-image-mcp?color=c2410c)](https://www.npmjs.com/package/ezkielyna-image-mcp) [![CI](https://github.com/EzkielynaGroup/ezkielyna-image-mcp/actions/workflows/test.yml/badge.svg)](https://github.com/EzkielynaGroup/ezkielyna-image-mcp/actions/workflows/test.yml) [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.EzkielynaGroup%2Fezkielyna--image--mcp-1f6feb)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.EzkielynaGroup/ezkielyna-image-mcp) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Powered by Ezkielyna API](https://ezkielyna.store/badge/powered-by-ezkielyna.svg)](https://ezkielyna.store/)
 <!-- /ezk:badges -->
 
 An [MCP](https://modelcontextprotocol.io) server that lets your AI assistant **create and edit images from files on your computer**: Claude Desktop, Claude Code, Cursor, OpenCode, or any other MCP client that runs local stdio servers. Images are generated through the [Ezkielyna API](https://ezkielyna.store/?utm_source=github&utm_medium=readme&utm_campaign=ezkielyna-image-mcp).
